@@ -1,0 +1,24 @@
+li{
+  display:inline-block;
+  text-decoration: none;
+  color: white;
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  margin-left: 9px;
+}
+li:hover{
+  background-color: black;
+}
+a{
+  color: white;
+  text-decoration: none;
+}
+header{
+  background-color: rgb(40, 42, 53);
+  height: 27px;
+  width: 100%;
+}
+p{
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 500;
+}
